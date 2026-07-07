@@ -1,0 +1,18 @@
+# Executable files
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# Private/generated data
+data/
